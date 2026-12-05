@@ -1,0 +1,254 @@
+/* ==============================
+   ABOUT SECTION
+============================== */
+
+.about-section {
+  background: #ffffff;
+  color: #17191d;
+}
+
+.section {
+  padding: 125px 9vw;
+  position: relative;
+}
+
+/* LAYOUT */
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 8vw;
+  padding: 95px 0 90px;
+  align-items: center;
+}
+
+/* SECTION LABEL */
+
+.section-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #858b96;
+  font: 9px var(--mono);
+  letter-spacing: 0.14em;
+  border-bottom: 1px solid rgba(23, 25, 29, 0.15);
+  padding-bottom: 18px;
+}
+
+/* HEADING */
+
+.section-heading {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(58px, 8vw, 112px);
+  line-height: 0.9;
+  letter-spacing: -0.09em;
+  margin: 0;
+  font-weight: 800;
+  color: #17191d;
+}
+
+.section-heading span {
+  color: #e63946;
+}
+
+/* ABOUT CONTENT */
+
+.about-copy {
+  max-width: 510px;
+  position: relative;
+  padding-left: 26px;
+}
+
+.about-symbol {
+  display: inline-block;
+  color: #c9a45b;
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+/* DESCRIPTION */
+
+.lead-copy {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(17px, 2vw, 24px);
+  font-weight: 600;
+  line-height: 1.65;
+  color: #292d34;
+  margin: 20px 0;
+}
+
+.body-copy {
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  line-height: 2;
+  color: #747b85;
+  max-width: 440px;
+}
+
+/* TEXT LINK */
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 24px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e63946;
+  font: 9px var(--mono);
+  letter-spacing: 0.12em;
+  color: #b51f2b;
+  text-decoration: none;
+  transition:
+    gap 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.text-link:hover {
+  gap: 25px;
+  color: #c9a45b;
+  border-color: #c9a45b;
+}
+
+.text-link:focus-visible {
+  outline: 2px solid #e63946;
+  outline-offset: 6px;
+}
+
+/* FOOTER */
+
+.about-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-top: 1px solid rgba(23, 25, 29, 0.15);
+  padding-top: 20px;
+  color: #858b96;
+  font: 8px var(--mono);
+  letter-spacing: 0.13em;
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 1024px) {
+  .section {
+    padding: 100px 6vw;
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 5vw;
+    padding: 75px 0;
+  }
+
+  .section-heading {
+    font-size: clamp(55px, 8vw, 85px);
+  }
+
+  .about-copy {
+    padding-left: 15px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 768px) {
+  .section {
+    padding: 85px 6vw;
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding: 65px 0;
+  }
+
+  .section-heading {
+    font-size: clamp(58px, 13vw, 85px);
+    line-height: 0.95;
+  }
+
+  .about-copy {
+    padding-left: 15px;
+    max-width: 100%;
+  }
+
+  .lead-copy {
+    font-size: 19px;
+    line-height: 1.6;
+  }
+
+  .body-copy {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .about-foot {
+    flex-wrap: wrap;
+    font-size: 8px;
+    line-height: 1.8;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 480px) {
+  .section {
+    padding: 70px 6vw;
+  }
+
+  .section-label {
+    font-size: 8px;
+    padding-bottom: 14px;
+  }
+
+  .about-layout {
+    gap: 35px;
+    padding: 50px 0 60px;
+  }
+
+  .section-heading {
+    font-size: clamp(48px, 13vw, 65px);
+  }
+
+  .about-copy {
+    padding-left: 10px;
+  }
+
+  .about-symbol {
+    font-size: 22px;
+  }
+
+  .lead-copy {
+    font-size: 17px;
+  }
+
+  .body-copy {
+    font-size: 12px;
+  }
+
+  .text-link {
+    font-size: 8px;
+  }
+
+  .about-foot {
+    gap: 12px;
+  }
+}
+
+/* ==============================
+   ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .text-link {
+    transition: none;
+  }
+}

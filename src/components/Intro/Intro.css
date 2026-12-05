@@ -1,0 +1,175 @@
+/* =================================
+   INTRO SCREEN
+================================= */
+
+.intro-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  background: #0d0f12;
+
+  display: grid;
+  place-items: center;
+
+  overflow: hidden;
+}
+
+/* INTRO TYPOGRAPHY */
+
+.intro-word-wrap {
+  width: min(850px, 84vw);
+  overflow: hidden;
+}
+
+.intro-word-wrap h1 {
+  margin: 0;
+
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(3.5rem, 11vw, 9rem);
+  font-weight: 800;
+
+  letter-spacing: -0.09em;
+  line-height: 0.9;
+
+  color: #f5f6f8;
+  white-space: nowrap;
+
+  will-change: transform, opacity;
+}
+
+.intro-word-wrap h1 span {
+  color: #e63946;
+}
+
+/* PROGRESS LINE */
+
+.intro-progress {
+  height: 2px;
+  width: 100%;
+
+  margin-top: 32px;
+
+  background: rgba(191, 196, 204, 0.18);
+  overflow: hidden;
+}
+
+.intro-progress i {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    #e63946,
+    #c9a45b,
+    #e8eaed
+  );
+
+  transform-origin: left;
+}
+
+/* BOTTOM CAPTION */
+
+.intro-caption {
+  position: absolute;
+  bottom: 34px;
+  right: 5vw;
+
+  color: #9299a3;
+
+  font-family: var(--mono, "DM Mono", monospace);
+  font-size: 9px;
+  letter-spacing: 0.16em;
+}
+
+/* SUBTLE BACKGROUND DETAIL */
+
+.intro-screen::before {
+  content: "";
+  position: absolute;
+
+  width: 480px;
+  height: 480px;
+
+  border: 1px solid rgba(191, 196, 204, 0.06);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.intro-screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: radial-gradient(
+    circle at center,
+    rgba(230, 57, 70, 0.045),
+    transparent 65%
+  );
+
+  pointer-events: none;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .intro-word-wrap {
+    width: 88vw;
+  }
+
+  .intro-word-wrap h1 {
+    font-size: clamp(3rem, 12vw, 6rem);
+  }
+
+  .intro-progress {
+    margin-top: 24px;
+  }
+
+  .intro-caption {
+    right: 6vw;
+    bottom: 26px;
+    font-size: 8px;
+  }
+
+  .intro-screen::before {
+    width: 350px;
+    height: 350px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .intro-word-wrap {
+    width: 90vw;
+  }
+
+  .intro-word-wrap h1 {
+    font-size: clamp(2.7rem, 12vw, 4rem);
+    letter-spacing: -0.08em;
+  }
+
+  .intro-progress {
+    margin-top: 20px;
+  }
+
+  .intro-caption {
+    right: 5vw;
+    bottom: 22px;
+  }
+
+  .intro-screen::before {
+    width: 260px;
+    height: 260px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-word-wrap h1 {
+    will-change: auto;
+  }
+}

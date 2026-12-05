@@ -1,0 +1,251 @@
+/* ==============================
+   EXPERIENCE SECTION
+============================== */
+
+.experience-section {
+  background: #17191d;
+  color: #e8eaed;
+}
+
+/* MAIN LAYOUT */
+
+.experience-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 9vw;
+  padding-top: 90px;
+  align-items: start;
+}
+
+/* SECTION LABEL */
+
+.experience-section .section-label {
+  color: #9299a3;
+  border-bottom: 1px solid rgba(191, 196, 204, 0.15);
+}
+
+/* LEFT SIDE */
+
+.experience-layout .section-heading {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(65px, 9vw, 125px);
+  line-height: 0.88;
+  letter-spacing: -0.09em;
+  color: #ffffff;
+}
+
+.experience-layout .section-heading span {
+  color: #e63946;
+}
+
+.experience-intro {
+  max-width: 280px;
+  color: #9299a3;
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  line-height: 1.9;
+  margin-top: 35px;
+}
+
+/* ==============================
+   TIMELINE
+============================== */
+
+.timeline {
+  border-left: 1px solid rgba(230, 57, 70, 0.35);
+  padding-left: 35px;
+}
+
+.timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 125px 1fr;
+  gap: 22px;
+  padding: 0 0 48px;
+}
+
+/* TIMELINE DOT */
+
+.timeline-dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: #e63946;
+  border-radius: 50%;
+  left: -40px;
+  top: 5px;
+  box-shadow: 0 0 14px rgba(230, 57, 70, 0.5);
+}
+
+/* DATE / LABEL */
+
+.timeline-label {
+  color: #c9a45b;
+  font: 8px var(--mono);
+  letter-spacing: 0.1em;
+  line-height: 1.8;
+}
+
+/* TIMELINE CONTENT */
+
+.timeline-item h3 {
+  margin: 0 0 10px;
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+  letter-spacing: -0.04em;
+  font-weight: 700;
+  color: #e8eaed;
+}
+
+.timeline-item p {
+  margin: 0;
+  color: #9299a3;
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  line-height: 1.8;
+  max-width: 360px;
+}
+
+/* TIMELINE HOVER */
+
+.timeline-item h3 {
+  transition: color 0.3s ease;
+}
+
+.timeline-item:hover h3 {
+  color: #e8cc8d;
+}
+
+.timeline-item:hover .timeline-dot {
+  box-shadow: 0 0 18px rgba(230, 57, 70, 0.8);
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 1024px) {
+  .experience-layout {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 6vw;
+    padding-top: 70px;
+  }
+
+  .experience-layout .section-heading {
+    font-size: clamp(60px, 8vw, 95px);
+  }
+
+  .timeline {
+    padding-left: 28px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 95px 1fr;
+    gap: 15px;
+  }
+
+  .timeline-dot {
+    left: -33px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 768px) {
+  .experience-layout {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding-top: 60px;
+  }
+
+  .experience-layout .section-heading {
+    font-size: clamp(65px, 13vw, 95px);
+  }
+
+  .experience-intro {
+    max-width: 400px;
+    margin-top: 25px;
+    font-size: 13px;
+  }
+
+  .timeline {
+    padding-left: 28px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding-bottom: 40px;
+  }
+
+  .timeline-dot {
+    left: -33px;
+  }
+
+  .timeline-label {
+    font-size: 9px;
+  }
+
+  .timeline-item h3 {
+    font-size: 19px;
+  }
+
+  .timeline-item p {
+    font-size: 13px;
+    max-width: 100%;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 480px) {
+  .experience-layout {
+    padding-top: 45px;
+    gap: 40px;
+  }
+
+  .experience-layout .section-heading {
+    font-size: clamp(55px, 13vw, 72px);
+  }
+
+  .experience-intro {
+    font-size: 12px;
+  }
+
+  .timeline {
+    padding-left: 24px;
+  }
+
+  .timeline-dot {
+    left: -29px;
+    width: 7px;
+    height: 7px;
+  }
+
+  .timeline-item {
+    padding-bottom: 35px;
+  }
+
+  .timeline-item h3 {
+    font-size: 17px;
+  }
+
+  .timeline-item p {
+    font-size: 12px;
+    line-height: 1.9;
+  }
+}
+
+/* ==============================
+   ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-item h3 {
+    transition: none;
+  }
+}

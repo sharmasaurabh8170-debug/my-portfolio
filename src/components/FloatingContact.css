@@ -1,0 +1,329 @@
+/* =====================================
+   FLOATING CONTACT BUTTON
+===================================== */
+
+.floating-contact {
+  position: fixed;
+  right: 35px;
+  bottom: 32px;
+  z-index: 9999;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+
+  font-family: var(--mono);
+}
+
+/* MAIN BUTTON */
+
+.floating-contact-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 58px;
+  padding: 0 23px;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+
+  background: var(--red);
+  color: #fff;
+
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+
+  cursor: pointer;
+
+  box-shadow: 0 12px 35px rgba(230, 57, 70, 0.3);
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.floating-contact-button:hover {
+  transform: translateY(-5px);
+  background: #c92836;
+  box-shadow: 0 18px 45px rgba(230, 57, 70, 0.4);
+}
+
+.floating-contact-button.active {
+  background: #17191d;
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* =====================================
+   CONTACT POPUP
+===================================== */
+
+.contact-popup {
+  width: 320px;
+  margin-bottom: 18px;
+  padding: 25px;
+
+  background: #17191d;
+  color: #fff;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 15px;
+
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+
+  animation: contactPopupIn 0.3s ease both;
+}
+
+@keyframes contactPopupIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HEADER */
+
+.contact-popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.contact-popup-header span {
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 0.15em;
+}
+
+.contact-popup-header h3 {
+  margin: 10px 0 0;
+
+  font-family: Manrope, sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.06em;
+}
+
+.popup-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+
+  background: transparent;
+  color: #fff;
+
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.popup-close:hover {
+  background: var(--red);
+}
+
+/* DESCRIPTION */
+
+.contact-popup-description {
+  margin: 13px 0 22px;
+
+  color: #9299a3;
+  font-family: Manrope, sans-serif;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* CONTACT OPTIONS */
+
+.contact-option {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 14px 12px;
+  margin-bottom: 10px;
+
+  color: #fff;
+  text-decoration: none;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 9px;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.contact-option:hover {
+  transform: translateX(4px);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--red);
+}
+
+.contact-option-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.gmail-option .contact-option-icon {
+  color: #ff626d;
+}
+
+.whatsapp-option .contact-option-icon {
+  color: #4ade80;
+}
+
+.contact-option-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact-option-text strong {
+  font-family: Manrope, sans-serif;
+  font-size: 13px;
+}
+
+.contact-option-text small {
+  color: #9299a3;
+  font-size: 9px;
+}
+
+/* FOOTER */
+
+.contact-popup-footer {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-top: 20px;
+  padding-top: 17px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+  color: #9299a3;
+  font-size: 8px;
+  letter-spacing: 0.12em;
+}
+
+.availability-dot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+  background: #4ade80;
+
+  box-shadow: 0 0 10px rgba(74, 222, 128, 0.6);
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .floating-contact {
+    right: 17px;
+    bottom: 20px;
+  }
+
+  .floating-contact-button {
+    min-height: 52px;
+    padding: 0 17px;
+    gap: 9px;
+    font-size: 9px;
+  }
+
+  .contact-popup {
+    width: min(320px, calc(100vw - 34px));
+    padding: 21px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-popup,
+  .floating-contact-button,
+  .contact-option {
+    animation: none;
+    transition: none;
+  }
+}
+/* FINAL VIEWPORT-SAFE CONTACT PANEL */
+.floating-contact {
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  max-width: calc(100vw - 32px);
+}
+
+.contact-popup {
+  box-sizing: border-box;
+  width: min(320px, calc(100vw - 32px));
+  max-width: 100%;
+  max-height: min(620px, calc(100dvh - 112px), calc(100vh - 112px));
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.contact-option,
+.contact-option-text {
+  min-width: 0;
+}
+
+.contact-option-text small {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .floating-contact {
+    right: max(12px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
+  }
+
+  .floating-contact-button {
+    min-height: 50px;
+    max-width: calc(100vw - 24px);
+    padding-inline: 15px;
+    gap: 8px;
+    letter-spacing: 0.08em;
+  }
+
+  .contact-popup {
+    width: min(320px, calc(100vw - 24px));
+    max-height: calc(100dvh - 96px);
+    margin-bottom: 12px;
+    padding: clamp(16px, 5vw, 21px);
+  }
+}
+
+@media (max-width: 360px) {
+  .floating-contact-button {
+    min-height: 46px;
+    padding-inline: 12px;
+    font-size: 8px;
+  }
+}

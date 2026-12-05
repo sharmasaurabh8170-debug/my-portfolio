@@ -1,0 +1,591 @@
+/* =================================
+   HERO — CINEMATIC METALLIC DESIGN
+================================= */
+
+.hero {
+  min-height: 850px;
+  height: 100svh;
+  max-height: 1100px;
+  position: relative;
+  padding: 95px 7vw 35px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      ellipse at 70% 45%,
+      rgba(192, 197, 207, 0.10),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 80% 75%,
+      rgba(230, 57, 70, 0.08),
+      transparent 35%
+    ),
+    #17191d;
+}
+
+/* TEXTURE */
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.12;
+
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+}
+
+/* BACKGROUND CIRCLE */
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 65vw;
+  height: 65vw;
+  border: 1px solid rgba(191, 196, 204, 0.13);
+  border-radius: 50%;
+  right: -13vw;
+  top: 12%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* BACKGROUND GRID */
+
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.08;
+
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+
+  background-size: 85px 85px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    black 20%,
+    black 80%,
+    transparent
+  );
+
+  pointer-events: none;
+}
+
+/* =================================
+   TOP LABELS
+================================= */
+
+.hero-topline,
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  color: #aeb3bc;
+  font: 9px var(--mono);
+  letter-spacing: 0.13em;
+}
+
+.hero-topline b {
+  color: #e63946;
+  margin-left: 8px;
+}
+
+/* =================================
+   HERO CONTENT
+================================= */
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  flex: 1;
+  position: relative;
+  min-width: 0;
+}
+
+/* GIANT BACKGROUND TYPOGRAPHY */
+
+.hero-content::before {
+  content: "PORTFOLIO";
+  position: absolute;
+  left: -1vw;
+  top: 7%;
+  width: 110%;
+  white-space: nowrap;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(100px, 17vw, 260px);
+  font-weight: 800;
+  letter-spacing: -0.105em;
+  line-height: 0.85;
+  color: rgba(232, 234, 237, 0.075);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* =================================
+   LEFT CONTENT
+================================= */
+
+.hero-copy {
+  position: relative;
+  z-index: 2;
+  padding-top: 45px;
+}
+
+/* KICKER */
+
+.hero-kicker {
+  color: #bfc4cc;
+  font: 9px var(--mono);
+  letter-spacing: 0.15em;
+  margin: 0 0 25px;
+}
+
+.hero-kicker i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e63946;
+  margin-right: 10px;
+  box-shadow: 0 0 14px rgba(230, 57, 70, 0.8);
+}
+
+/* MAIN HEADING */
+
+.hero-copy h1 {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(64px, 9vw, 142px);
+  line-height: 0.82;
+  letter-spacing: -0.095em;
+  margin: 0;
+  font-weight: 800;
+  color: #f5f6f8;
+}
+
+.hero-copy h1 span {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(232, 234, 237, 0.8);
+}
+
+.hero-copy h1 b {
+  color: #e63946;
+  font-weight: 500;
+}
+
+/* ROLE */
+
+.hero-role {
+  margin: 30px 0 12px;
+  color: #e8cc8d;
+  font: 11px var(--mono);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+/* DESCRIPTION */
+
+.hero-description {
+  max-width: 430px;
+  color: #aeb3bc;
+  font-family: "Manrope", sans-serif;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.button {
+  min-height: 48px;
+  padding: 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  font: 9px var(--mono);
+  letter-spacing: 0.1em;
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
+    border-color 0.25s ease;
+}
+
+/* RED BUTTON */
+
+.button-gold {
+  background: #e63946;
+  color: #ffffff;
+  border: 1px solid #e63946;
+}
+
+.button-gold:hover {
+  background: #b51f2b;
+  border-color: #b51f2b;
+  transform: translateY(-3px);
+}
+
+/* SILVER OUTLINE BUTTON */
+
+.button-outline {
+  border: 1px solid rgba(191, 196, 204, 0.5);
+  color: #e8eaed;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.button-outline:hover {
+  border-color: #c9a45b;
+  color: #e8cc8d;
+}
+
+/* =================================
+   3D VISUAL
+================================= */
+
+.hero-visual {
+  height: min(570px, 65vh);
+  min-height: 360px;
+  position: relative;
+  min-width: 0;
+  z-index: 2;
+}
+
+.hero-visual canvas {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* METALLIC GLOW */
+
+.scene-glow {
+  position: absolute;
+  inset: 8%;
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(220, 225, 233, 0.19),
+      rgba(230, 57, 70, 0.11) 35%,
+      rgba(201, 164, 91, 0.08) 52%,
+      transparent 72%
+    );
+
+  filter: blur(25px);
+  pointer-events: none;
+}
+
+/* SCENE LABEL */
+
+.scene-index {
+  position: absolute;
+  right: 2%;
+  bottom: 7%;
+  font: 8px var(--mono);
+  letter-spacing: 0.14em;
+  color: #e8cc8d;
+  pointer-events: none;
+}
+
+.scene-index span {
+  display: block;
+  color: #aeb3bc;
+  margin-top: 8px;
+}
+
+/* =================================
+   BOTTOM INFORMATION
+================================= */
+
+.hero-bottom {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+
+.hero-bottom p {
+  line-height: 1.8;
+  margin: 0;
+  color: #e8eaed;
+}
+
+.hero-bottom p span {
+  color: #e63946;
+}
+
+/* SCROLL LINK */
+
+.round-link {
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(201, 164, 91, 0.7);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #e8cc8d;
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.round-link:hover {
+  background: #e63946;
+  border-color: #e63946;
+  color: #ffffff;
+  transform: translateY(4px);
+}
+
+.scroll-label {
+  justify-self: end;
+  align-self: center;
+  color: #aeb3bc;
+  font: 8px var(--mono);
+  letter-spacing: 0.13em;
+}
+
+/* COORDINATES */
+
+.hero-coordinate {
+  position: absolute;
+  right: 7vw;
+  top: 19%;
+  font: 8px var(--mono);
+  line-height: 1.8;
+  color: #aeb3bc;
+  text-align: right;
+  pointer-events: none;
+}
+
+/* FOCUS VISIBILITY */
+
+.button:focus-visible,
+.round-link:focus-visible {
+  outline: 2px solid #e8cc8d;
+  outline-offset: 5px;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1024px) {
+  .hero {
+    padding: 95px 6vw 30px;
+    min-height: 780px;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr 0.9fr;
+  }
+
+  .hero-content::before {
+    font-size: 17vw;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(65px, 9vw, 105px);
+  }
+
+  .hero-visual {
+    height: 480px;
+    min-height: 320px;
+  }
+
+  .hero-coordinate {
+    right: 6vw;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    min-height: 100svh;
+    max-height: none;
+    padding: 100px 6vw 30px;
+  }
+
+  .hero-topline,
+  .hero-bottom {
+    font-size: 8px;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+    flex: none;
+    padding: 65px 0 25px;
+  }
+
+  .hero-content::before {
+    top: 0;
+    left: -2vw;
+    font-size: 20vw;
+    opacity: 0.7;
+  }
+
+  .hero-copy {
+    padding-top: 0;
+  }
+
+  .hero-kicker {
+    font-size: 8px;
+    margin-bottom: 22px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(65px, 13vw, 100px);
+    line-height: 0.88;
+  }
+
+  .hero-role {
+    margin-top: 25px;
+    font-size: 10px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+    max-width: 450px;
+  }
+
+  .hero-visual {
+    height: 390px;
+    min-height: 300px;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .hero-coordinate {
+    top: auto;
+    bottom: 40%;
+    right: 6vw;
+    font-size: 7px;
+  }
+
+  .scene-index {
+    bottom: 5%;
+  }
+
+  .hero-bottom {
+    margin-top: 15px;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 90px 6vw 25px;
+  }
+
+  .hero-topline,
+  .hero-bottom {
+    font-size: 7px;
+    letter-spacing: 0.08em;
+  }
+
+  .hero-content {
+    padding-top: 55px;
+  }
+
+  .hero-content::before {
+    font-size: 19vw;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(55px, 13vw, 72px);
+    line-height: 0.92;
+  }
+
+  .hero-kicker {
+    font-size: 7px;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-role {
+    font-size: 9px;
+    line-height: 1.7;
+  }
+
+  .hero-description {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .hero-actions {
+    gap: 9px;
+    margin-top: 23px;
+  }
+
+  .button {
+    min-height: 44px;
+    padding: 0 13px;
+    font-size: 8px;
+    gap: 10px;
+  }
+
+  .hero-visual {
+    height: 320px;
+    min-height: 260px;
+    margin-top: 10px;
+  }
+
+  .hero-coordinate {
+    display: none;
+  }
+
+  .round-link {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .round-link {
+    transition: none;
+  }
+
+  .button:hover,
+  .round-link:hover {
+    transform: none;
+  }
+}

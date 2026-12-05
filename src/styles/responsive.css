@@ -1,0 +1,494 @@
+/* =========================
+   TABLET — 900px
+========================= */
+
+@media (max-width: 900px) {
+  .section {
+    padding: 100px 6vw;
+  }
+
+  /* HERO */
+
+  .hero {
+    min-height: 780px;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr 0.8fr;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(65px, 10vw, 105px);
+  }
+
+  .hero-visual {
+    height: 480px;
+  }
+
+  /* ABOUT */
+
+  .about-layout {
+    gap: 5vw;
+  }
+
+  /* PROJECTS */
+
+  .project-card {
+    gap: 4vw;
+  }
+
+  .project-art {
+    height: 320px;
+  }
+
+  /* SKILLS */
+
+  .skill-group {
+    gap: 15px;
+  }
+
+  /* EXPERIENCE */
+
+  .experience-layout {
+    gap: 5vw;
+  }
+}
+
+/* =========================
+   MOBILE — 650px
+========================= */
+
+@media (max-width: 650px) {
+  html {
+    scroll-padding-top: 70px;
+  }
+
+  /* =====================
+     HERO
+  ===================== */
+
+  .hero {
+    min-height: 790px;
+    height: auto;
+    padding: 90px 6vw 28px;
+  }
+
+  .hero-topline {
+    padding-top: 15px;
+    font-size: 7px;
+    gap: 12px;
+  }
+
+  .hero-topline span:last-child {
+    text-align: right;
+  }
+
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+
+    padding: 70px 0 35px;
+  }
+
+  .hero-copy {
+    padding: 0;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(58px, 15vw, 92px);
+  }
+
+  .hero-kicker {
+    font-size: 7px;
+  }
+
+  .hero-role {
+    font-size: 9px;
+  }
+
+  .hero-description {
+    font-size: 11px;
+    max-width: 340px;
+  }
+
+  .hero-visual {
+    height: 300px;
+    min-height: 270px;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .hero-coordinate {
+    display: none;
+  }
+
+  .hero-bottom p {
+    font-size: 9px;
+  }
+
+  .hero-bottom {
+    font-size: 8px;
+  }
+
+  .scroll-label {
+    display: none;
+  }
+
+  /* =====================
+     GENERAL SECTIONS
+  ===================== */
+
+  .section {
+    padding: 78px 6vw;
+  }
+
+  .section-label {
+    font-size: 7px;
+    gap: 12px;
+  }
+
+  .section-label span:last-child {
+    text-align: right;
+  }
+
+  .section-heading {
+    font-size: clamp(55px, 15vw, 90px);
+  }
+
+  /* =====================
+     ABOUT
+  ===================== */
+
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 42px;
+    padding: 60px 0;
+  }
+
+  .about-copy {
+    padding-left: 8%;
+  }
+
+  .lead-copy {
+    font-size: 17px;
+  }
+
+  .about-foot {
+    font-size: 7px;
+    gap: 15px;
+  }
+
+  /* =====================
+     SKILLS
+  ===================== */
+
+  .skills-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 60px 0 42px;
+  }
+
+  .skills-heading .section-heading {
+    font-size: clamp(55px, 13vw, 90px);
+  }
+
+  .skills-heading > p {
+    margin-top: 0;
+    font-size: 10px;
+  }
+
+  .skill-group {
+    grid-template-columns: 28px 1fr 18px;
+    gap: 12px;
+    min-height: 125px;
+  }
+
+  .skill-group h3 {
+    font-size: 17px;
+  }
+
+  .skill-tags span {
+    font-size: 8px;
+    padding: 8px;
+  }
+
+  /* =====================
+     PROJECTS
+  ===================== */
+
+  .projects-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 60px 0 42px;
+  }
+
+  .projects-heading .section-heading {
+    font-size: clamp(55px, 13vw, 90px);
+  }
+
+  .projects-intro {
+    gap: 12px;
+  }
+
+  .projects-intro p {
+    margin-top: 0;
+    font-size: 10px;
+  }
+
+  .project-list {
+    gap: 50px;
+  }
+
+  .project-card,
+  .project-card:nth-child(even) {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .project-card:nth-child(even) .project-art {
+    order: 0;
+  }
+
+  .project-art {
+    height: 275px;
+    width: 100%;
+  }
+
+  .project-info h3 {
+    font-size: 38px;
+  }
+
+  .projects-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* =====================
+     EXPERIENCE
+  ===================== */
+
+  .experience-layout {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding-top: 60px;
+  }
+
+  .timeline {
+    padding-left: 24px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-bottom: 38px;
+  }
+
+  .timeline-dot {
+    left: -29px;
+  }
+
+  /* =====================
+     CONTACT
+  ===================== */
+
+  .contact-section {
+    padding: 78px 6vw 55px;
+  }
+
+  .contact-kicker {
+    margin-top: 60px;
+    font-size: 7px;
+  }
+
+  .contact-section h2 {
+    font-size: clamp(49px, 13vw, 85px);
+  }
+
+  .contact-bottom {
+    margin-top: 65px;
+    display: block;
+  }
+
+  .contact-hint {
+    display: block;
+    text-align: left;
+    margin-top: 20px;
+  }
+
+  /* =====================
+     FOOTER
+  ===================== */
+
+  .footer {
+    padding: 24px 6vw;
+    flex-wrap: wrap;
+    font-size: 7px;
+  }
+
+  .footer-tagline {
+    display: none;
+  }
+}
+
+/* =========================
+   SMALL MOBILE — 480px
+========================= */
+
+@media (max-width: 480px) {
+  .section {
+    padding: 65px 6vw;
+  }
+
+  /* HERO */
+
+  .hero {
+    min-height: 750px;
+    padding-top: 85px;
+  }
+
+  .hero-content {
+    padding-top: 55px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(54px, 14vw, 72px);
+  }
+
+  .hero-visual {
+    height: 250px;
+    min-height: 230px;
+  }
+
+  .hero-actions {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  /* ABOUT */
+
+  .about-layout {
+    padding: 48px 0;
+    gap: 32px;
+  }
+
+  .about-foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* SKILLS */
+
+  .skills-heading {
+    padding-top: 45px;
+  }
+
+  .skills-heading .section-heading {
+    font-size: 62px;
+  }
+
+  .skill-group {
+    grid-template-columns: 28px 1fr 15px;
+    gap: 9px;
+  }
+
+  .skill-index {
+    font-size: 8px;
+  }
+
+  .skill-group h3 {
+    font-size: 16px;
+  }
+
+  .skill-tags span {
+    padding: 7px 8px;
+    font-size: 7px;
+  }
+
+  /* PROJECTS */
+
+  .projects-heading {
+    padding-top: 45px;
+  }
+
+  .projects-heading .section-heading {
+    font-size: 58px;
+  }
+
+  .project-list {
+    gap: 45px;
+  }
+
+  .project-art {
+    height: 250px;
+  }
+
+  .art-core {
+    font-size: 42px;
+  }
+
+  .project-info h3 {
+    font-size: 36px;
+  }
+
+  .project-tags {
+    gap: 6px;
+  }
+
+  .project-tags span {
+    padding: 7px 8px;
+    font-size: 7px;
+  }
+
+  /* EXPERIENCE */
+
+  .experience-layout {
+    gap: 38px;
+  }
+
+  /* CONTACT */
+
+  .contact-section h2 {
+    font-size: 49px;
+  }
+
+  /* FOOTER */
+
+  .footer {
+    padding: 25px 6vw;
+  }
+}
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* FINAL MOBILE SAFETY OVERRIDES */
+@media (max-width: 768px) {
+  .site-header { max-width: 100%; }
+  .nav-links { display: flex; }
+  .nav-links:not(.nav-open) { visibility: hidden; }
+  .hero, .section, .contact-section, .footer,
+  .project-card, .project-info, .about-layout,
+  .experience-layout { min-width: 0; max-width: 100%; }
+  .floating-contact { right: max(12px, env(safe-area-inset-right)); }
+  .contact-popup { max-width: calc(100vw - 24px); }
+  .project-art, .hero-visual { min-width: 0; }
+}
